@@ -3,17 +3,17 @@
   <channel>
     <title>XP Coordinación (estable)</title>
     <item>
-      <title>Versión 1.0.15</title>
-      <pubDate>Tue, 01 Dec 2026 00:15:44 +0000</pubDate>
-      <sparkle:version>1.0.15.1000</sparkle:version>
-      <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+      <title>Versión 1.0.16</title>
+      <pubDate>Tue, 01 Dec 2026 03:26:21 +0000</pubDate>
+      <sparkle:version>1.0.16.1000</sparkle:version>
+      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
       <sparkle:channel>estable</sparkle:channel>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/leosanxyz/xp-descargas/releases/download/v1.0.15/XP-1.0.15-mac.dmg" length="53020995" type="application/octet-stream" sparkle:edSignature="Zb6RjsVED9F3UVwQJagrpDAk8lIDvPZavhceCldDHI1vPA4ypa/GOmEkfuG/pCq0Vq7/N6vy6Q+X85lhBgSsCQ=="/>
+      <enclosure url="https://github.com/leosanxyz/xp-descargas/releases/download/v1.0.16/XP-1.0.16-mac.dmg" length="53318043" type="application/octet-stream" sparkle:edSignature="lYkKYK3eH7y0IKzhh8FERFDD51ViRQj23VEDEJmU87qEsjfvegF1N21nD7tbPVa2Uv+yNT0LR48kSxwaXhFJCA=="/>
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: dInBYxh6frhfLeNAANr1Qupajtzb3TQcHoOHACs3/5Se9mSsewVAeF9T9kw7EzTYgcniDTCN5x707S8cssf8Ag==
+edSignature: EEu/Mg//765PusGmMruwOuwETO8jkp+YW5ZoXIWuuaIZ5uV7SQGB3wcBhHJ/kcPKIuiwULwtWl2szzGLI5a6Cg==
 length: 838
 -->
